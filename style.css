@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .pure{
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 10px;
+ }
+ .design{
+    border: 7px solid gray; 
+    margin-right: 1000px;
+    margin-left: 500px;
+    padding: 20px;
+    background-color: rgb(179, 179, 179);
+    text-align: center;
+ }
+ img{
+    width: 200px;
+    height: 200px;
+    transition: 1s ease all;
+ }
+ img:hover{
+    box-shadow: 0 0 10px 10px rgb(73, 73, 73);
+    transition: 1s ease all;
+ }
+ .launch{
+    border: 7px solid gray; 
+    margin-right: 1000px;
+    margin-left: 500px;
+    padding: 20px;
+    background-color: rgb(179, 179, 179);
+    text-align: center;
+    margin-top: 5px;
+ }
+  .code{
+      border: 7px solid gray; 
+    margin-right: 1000px;
+    margin-left: 500px;
+    padding: 20px;
+    background-color: rgb(179, 179, 179);
+    text-align: center;
+    margin-top: 5px;
+  }
+  .rasm{
+    background-color: pink;
+  }
+  button{
+    padding: 5px;
+    display: flex;
+    justify-content: flex-start;
+  }
